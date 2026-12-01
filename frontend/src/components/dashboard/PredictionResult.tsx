@@ -1,0 +1,1 @@
+export { PredictionResult } from '../PredictionResult';

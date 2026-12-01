@@ -1,0 +1,226 @@
+[
+  {
+    "sample_name": "User Transparent Water Bottle (on white)",
+    "sample_path": "ml/data/test_samples/transparent_bottle_crop.jpg",
+    "sample_type": "OOD Transparent Plastic on White Canvas",
+    "actual_label": "plastic",
+    "custom_cnn": {
+      "predicted_class": "paper",
+      "confidence": 61.92,
+      "is_correct": false,
+      "probabilities": {
+        "cardboard": 16.78,
+        "glass": 6.85,
+        "metal": 0.57,
+        "paper": 61.92,
+        "plastic": 13.1,
+        "trash": 0.78
+      }
+    },
+    "mobilenet_v2": {
+      "predicted_class": "plastic",
+      "confidence": 86.34,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 0.01,
+        "glass": 12.1,
+        "metal": 0.92,
+        "paper": 0.22,
+        "plastic": 86.34,
+        "trash": 0.41
+      }
+    }
+  },
+  {
+    "sample_name": "Clear Plastic Bottle (TrashNet Test)",
+    "sample_path": "ml/data/raw/dataset-resized/plastic/plastic441.jpg",
+    "sample_type": "Clear Plastic Bottle",
+    "actual_label": "plastic",
+    "custom_cnn": {
+      "predicted_class": "plastic",
+      "confidence": 39.86,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 2.65,
+        "glass": 36.03,
+        "metal": 4.92,
+        "paper": 13.78,
+        "plastic": 39.86,
+        "trash": 2.77
+      }
+    },
+    "mobilenet_v2": {
+      "predicted_class": "glass",
+      "confidence": 49.22,
+      "is_correct": false,
+      "probabilities": {
+        "cardboard": 0.1,
+        "glass": 49.22,
+        "metal": 28.05,
+        "paper": 0.17,
+        "plastic": 21.6,
+        "trash": 0.86
+      }
+    }
+  },
+  {
+    "sample_name": "Colored Plastic Container (TrashNet Test)",
+    "sample_path": "ml/data/raw/dataset-resized/plastic/plastic123.jpg",
+    "sample_type": "Colored Plastic Bottle/Tub",
+    "actual_label": "plastic",
+    "custom_cnn": {
+      "predicted_class": "plastic",
+      "confidence": 43.22,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 8.23,
+        "glass": 7.39,
+        "metal": 9.19,
+        "paper": 24.23,
+        "plastic": 43.22,
+        "trash": 7.74
+      }
+    },
+    "mobilenet_v2": {
+      "predicted_class": "plastic",
+      "confidence": 92.37,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 0.03,
+        "glass": 1.91,
+        "metal": 5.3,
+        "paper": 0.18,
+        "plastic": 92.37,
+        "trash": 0.22
+      }
+    }
+  },
+  {
+    "sample_name": "Crumpled Plastic Item (TrashNet Test)",
+    "sample_path": "ml/data/raw/dataset-resized/plastic/plastic316.jpg",
+    "sample_type": "Crumpled Plastic",
+    "actual_label": "plastic",
+    "custom_cnn": {
+      "predicted_class": "plastic",
+      "confidence": 89.71,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 0.65,
+        "glass": 6.52,
+        "metal": 0.38,
+        "paper": 2.74,
+        "plastic": 89.71,
+        "trash": 0.01
+      }
+    },
+    "mobilenet_v2": {
+      "predicted_class": "plastic",
+      "confidence": 95.54,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 0.0,
+        "glass": 4.06,
+        "metal": 0.27,
+        "paper": 0.12,
+        "plastic": 95.54,
+        "trash": 0.01
+      }
+    }
+  },
+  {
+    "sample_name": "Glass Bottle (TrashNet Test)",
+    "sample_path": "ml/data/raw/dataset-resized/glass/glass183.jpg",
+    "sample_type": "Clear/Green Glass Bottle",
+    "actual_label": "glass",
+    "custom_cnn": {
+      "predicted_class": "paper",
+      "confidence": 50.52,
+      "is_correct": false,
+      "probabilities": {
+        "cardboard": 1.8,
+        "glass": 7.78,
+        "metal": 1.38,
+        "paper": 50.52,
+        "plastic": 36.48,
+        "trash": 2.05
+      }
+    },
+    "mobilenet_v2": {
+      "predicted_class": "glass",
+      "confidence": 68.4,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 0.08,
+        "glass": 68.4,
+        "metal": 5.99,
+        "paper": 1.56,
+        "plastic": 13.59,
+        "trash": 10.38
+      }
+    }
+  },
+  {
+    "sample_name": "Cardboard Box (TrashNet Test)",
+    "sample_path": "ml/data/raw/dataset-resized/cardboard/cardboard24.jpg",
+    "sample_type": "Brown Corrugated Cardboard",
+    "actual_label": "cardboard",
+    "custom_cnn": {
+      "predicted_class": "cardboard",
+      "confidence": 59.4,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 59.4,
+        "glass": 5.21,
+        "metal": 0.97,
+        "paper": 26.27,
+        "plastic": 6.03,
+        "trash": 2.12
+      }
+    },
+    "mobilenet_v2": {
+      "predicted_class": "cardboard",
+      "confidence": 89.29,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 89.29,
+        "glass": 0.24,
+        "metal": 1.39,
+        "paper": 2.55,
+        "plastic": 0.51,
+        "trash": 6.01
+      }
+    }
+  },
+  {
+    "sample_name": "Paper Document (TrashNet Test)",
+    "sample_path": "ml/data/raw/dataset-resized/paper/paper570.jpg",
+    "sample_type": "Printed White Paper",
+    "actual_label": "paper",
+    "custom_cnn": {
+      "predicted_class": "paper",
+      "confidence": 51.17,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 4.44,
+        "glass": 10.1,
+        "metal": 22.32,
+        "paper": 51.17,
+        "plastic": 7.72,
+        "trash": 4.25
+      }
+    },
+    "mobilenet_v2": {
+      "predicted_class": "paper",
+      "confidence": 92.93,
+      "is_correct": true,
+      "probabilities": {
+        "cardboard": 1.0,
+        "glass": 0.81,
+        "metal": 2.57,
+        "paper": 92.93,
+        "plastic": 1.54,
+        "trash": 1.15
+      }
+    }
+  }
+]

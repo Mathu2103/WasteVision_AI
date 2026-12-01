@@ -1,0 +1,15 @@
+.venv
+.git
+.gitignore
+.pytest_cache
+__pycache__
+*.pyc
+*.pyo
+node_modules
+dist
+.env
+ml/data/raw
+ml/data/splits
+ml/reports/*.png
+tests/__pycache__
+backend/data/*.db

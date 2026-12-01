@@ -1,0 +1,100 @@
+{
+  "dataset_name": "TrashNet",
+  "random_seed": 42,
+  "total_valid_images": 2527,
+  "duplicates_detected": 3,
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "class_to_idx": {
+    "cardboard": 0,
+    "glass": 1,
+    "metal": 2,
+    "paper": 3,
+    "plastic": 4,
+    "trash": 5
+  },
+  "total_distribution": {
+    "cardboard": 403,
+    "glass": 501,
+    "metal": 410,
+    "paper": 594,
+    "plastic": 482,
+    "trash": 137
+  },
+  "full_splits": {
+    "train": {
+      "total": 1768,
+      "by_class": {
+        "cardboard": 282,
+        "glass": 350,
+        "metal": 287,
+        "paper": 416,
+        "plastic": 337,
+        "trash": 96
+      }
+    },
+    "val": {
+      "total": 379,
+      "by_class": {
+        "cardboard": 61,
+        "glass": 75,
+        "metal": 61,
+        "paper": 89,
+        "plastic": 72,
+        "trash": 21
+      }
+    },
+    "test": {
+      "total": 380,
+      "by_class": {
+        "cardboard": 60,
+        "glass": 76,
+        "metal": 62,
+        "paper": 89,
+        "plastic": 73,
+        "trash": 20
+      }
+    }
+  },
+  "subset_splits": {
+    "train": {
+      "total": 559,
+      "by_class": {
+        "cardboard": 89,
+        "glass": 111,
+        "metal": 91,
+        "paper": 131,
+        "plastic": 107,
+        "trash": 30
+      }
+    },
+    "val": {
+      "total": 119,
+      "by_class": {
+        "cardboard": 19,
+        "glass": 23,
+        "metal": 19,
+        "paper": 28,
+        "plastic": 23,
+        "trash": 7
+      }
+    },
+    "test": {
+      "total": 120,
+      "by_class": {
+        "cardboard": 19,
+        "glass": 24,
+        "metal": 20,
+        "paper": 28,
+        "plastic": 23,
+        "trash": 6
+      }
+    }
+  }
+}

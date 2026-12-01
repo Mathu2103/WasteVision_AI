@@ -1,0 +1,37 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: wastevision-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - MODEL_CHECKPOINT_PATH=/app/ml/artifacts/mobilenet_best.pth
+      - DATABASE_PATH=/app/data/predictions.db
+      - ALLOWED_ORIGINS=http://localhost,http://localhost:80,http://localhost:5173
+    volumes:
+      - backend-data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: wastevision-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  backend-data:
+    driver: local

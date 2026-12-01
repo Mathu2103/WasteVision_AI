@@ -1,0 +1,43 @@
+{
+  "model_name": "MobileNetV2",
+  "pretrained_weights": "MobileNet_V2_Weights.DEFAULT (ImageNet-1K)",
+  "checkpoint_path": "ml/artifacts/mobilenet_best.pth",
+  "input_resolution": [
+    224,
+    224
+  ],
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "class_to_idx": {
+    "cardboard": 0,
+    "glass": 1,
+    "metal": 2,
+    "paper": 3,
+    "plastic": 4,
+    "trash": 5
+  },
+  "best_epoch": 6,
+  "best_val_accuracy": 83.90501319261213,
+  "best_val_loss": 0.47879819697786447,
+  "training_time_seconds": 118.17,
+  "total_parameters": 2231558,
+  "checkpoint_size_mb": 8.74
+}
